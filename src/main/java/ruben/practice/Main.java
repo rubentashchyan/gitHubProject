@@ -5,4 +5,7 @@ public class Main {
         System.out.println("Hello World");
     }
 
+    public void anyMethod() {
+        System.out.println("Hello World");
+    }
 }
